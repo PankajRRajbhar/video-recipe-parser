@@ -1,4 +1,4 @@
-# YouTube Recipe Extractor
+# Video Recipe Extractor
 
 This project is a Python-based pipeline that automates the process of extracting recipe details from video links (YouTube, Instagram, X, etc.). It downloads the audio, transcribes it using OpenAI's Whisper, and then uses Google's Gemini LLM to parse the transcription into a structured JSON format containing the dish name, ingredients, utensils, and steps.
 
