@@ -1,0 +1,6 @@
+openai-whisper
+yt-dlp
+google-generativeai
+python-dotenv
+torch
+--extra-index-url https://download.pytorch.org/whl/cu121
