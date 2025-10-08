@@ -157,14 +157,25 @@ def transcribe_and_process(audio_file, whisper_model, source_url):
 def main():
     print(f"Using device: {device}")
     print("Loading Whisper model...")
-    whisper_model = whisper.load_model("base", device=device)
+    whisper_model = whisper.load_model("turbo", device=device)
 
     links = [ 
-            "https://www.instagram.com/reel/DJQ7qgZTTj0/",
-            "https://x.com/FoodNetwork/status/1969522149862851056/video/1",
+            "https://www.youtube.com/watch?v=atZv0KZwLoc",
+            "https://www.youtube.com/watch?v=d-XL05EYWrQ",
+            "https://www.youtube.com/watch?v=zEH8-jU0rqs",
+            "https://www.facebook.com/Cookingstudious/videos/448062843964200",
+            "https://www.facebook.com/reel/1593522515146406",
+            "https://www.facebook.com/reel/2580140478997394",
             "https://www.facebook.com/reel/791143070312371",
             "https://www.facebook.com/reel/2550325925332553",
-            "https://www.facebook.com/reel/2580140478997394",
+            "https://www.facebook.com/Ngamcheewa/videos/295222306797413",
+            "https://www.facebook.com/watch?v=1092478982869935",
+            "https://www.facebook.com/watch?v=1128883152713393",
+            "https://www.facebook.com/watch?v=1528499288520002",
+            "https://www.facebook.com/watch?v=980050864247311",
+            "https://www.facebook.com/ashusvegdelicacies/videos/810315131411877"
+            "https://www.instagram.com/reel/DJQ7qgZTTj0/",
+            "https://x.com/FoodNetwork/status/1969522149862851056/video/1",
             "https://www.youtube.com/shorts/lgtdcVvwb0M",
             "https://www.youtube.com/watch?v=6jAIdR0wHXU"
         ]
