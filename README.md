@@ -24,8 +24,8 @@ Follow these steps to set up the project environment.
 
 1.  **Clone the Repository**
     ```sh
-    git clone <your-repository-url>
-    cd <your-repository-directory>
+    git clone video-recipe-parser
+    cd video-recipe-parser
     ```
 
 2.  **Create and Activate Virtual Environment with `uv`**
